@@ -35,6 +35,18 @@ export function ProductReport() {
           </div>
         </header>
 
+        <section className="mb-8 sm:mb-12 bg-black text-white p-6 sm:p-8 rounded-lg">
+          <h2 className="text-lg sm:text-xl font-medium mb-3 sm:mb-4">
+            Long-Term Vision
+          </h2>
+          <p className="text-sm sm:text-base leading-relaxed mb-4">
+            We're building the OS layer for human–AI communication — where speaking becomes the new typing.
+          </p>
+          <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">
+            Capsona is just the start; we want to redefine how humans and computers collaborate, through intelligent voice-first systems that understand intent, not just input.
+          </p>
+        </section>
+
         <section className="mb-8 sm:mb-12">
           <h2 className="text-lg sm:text-xl font-medium text-black mb-3 sm:mb-4 pb-2 border-b border-gray-100">
             The Problem
@@ -149,7 +161,7 @@ export function ProductReport() {
               <div className="space-y-3 text-xs">
                 <div className="flex justify-between py-2 border-b border-gray-100">
                   <span className="text-gray-600">Global Voice Assistant Market (2030)</span>
-                  <span className="font-medium text-black">$49B</span>
+                  <span className="font-medium text-black">₹4.1 Lakh Cr</span>
                 </div>
                 <div className="flex justify-between py-2 border-b border-gray-100">
                   <span className="text-gray-600">CAGR</span>
@@ -318,6 +330,59 @@ export function ProductReport() {
               </ul>
             </div>
           </div>
+        </section>
+
+        <section className="mb-8 sm:mb-12">
+          <h2 className="text-lg sm:text-xl font-medium text-black mb-3 sm:mb-4 pb-2 border-b border-gray-100">
+            Return on Investment (ROI)
+          </h2>
+          <p className="text-xs sm:text-sm text-gray-700 leading-relaxed mb-6">
+            Capsona transforms time into value. Power users save up to 3-4 hours daily on typing and editing tasks. For just ₹99/month, even conservative estimates show massive ROI for knowledge workers.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 mb-6">
+            <div className="bg-black text-white p-4 sm:p-5 rounded">
+              <div className="text-2xl sm:text-3xl font-light mb-2">60-90 hrs</div>
+              <div className="text-xs text-gray-300 mb-3">Saved per month</div>
+              <div className="text-xs text-gray-400">For power users (3-4 hrs/day)</div>
+            </div>
+            <div className="bg-black text-white p-4 sm:p-5 rounded">
+              <div className="text-2xl sm:text-3xl font-light mb-2">₹60K-₹90K</div>
+              <div className="text-xs text-gray-300 mb-3">Value generated monthly</div>
+              <div className="text-xs text-gray-400">@ ₹1,000/hour billable rate</div>
+            </div>
+            <div className="bg-black text-white p-4 sm:p-5 rounded">
+              <div className="text-2xl sm:text-3xl font-light mb-2">600-900×</div>
+              <div className="text-xs text-gray-300 mb-3">ROI multiplier</div>
+              <div className="text-xs text-gray-400">Compared to ₹99/month cost</div>
+            </div>
+          </div>
+
+          <div className="border border-gray-200 rounded p-4 sm:p-5">
+            <h3 className="text-sm font-medium text-black mb-3">Cost-Benefit Analysis (Conservative)</h3>
+            <div className="space-y-3 text-xs">
+              <div className="flex justify-between py-2 border-b border-gray-100">
+                <span className="text-gray-600">Monthly subscription cost</span>
+                <span className="font-medium text-black">₹99</span>
+              </div>
+              <div className="flex justify-between py-2 border-b border-gray-100">
+                <span className="text-gray-600">Time saved (60 hrs @ ₹1,000/hr)</span>
+                <span className="font-medium text-black">₹60,000</span>
+              </div>
+              <div className="flex justify-between py-2 border-b border-gray-100">
+                <span className="text-gray-600">Productivity gains (52% efficiency boost)</span>
+                <span className="font-medium text-black">Priceless</span>
+              </div>
+              <div className="flex justify-between py-2 bg-gray-50 -mx-4 sm:-mx-5 px-4 sm:px-5">
+                <span className="text-black font-medium">Net monthly value</span>
+                <span className="font-bold text-black">₹59,901</span>
+              </div>
+            </div>
+          </div>
+
+          <p className="text-xs text-gray-600 mt-4 italic">
+            *Power users can save 3-4 hours daily. Individual results may vary depending on usage patterns and hourly rates.
+          </p>
         </section>
 
         <footer className="border-t border-gray-200 pt-6 sm:pt-8 text-xs text-gray-600">

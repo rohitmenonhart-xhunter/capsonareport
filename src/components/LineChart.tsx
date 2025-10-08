@@ -79,7 +79,7 @@ export function LineChart() {
         {data.map((d, i) => (
           <div key={i} className="text-center">
             <div className="text-gray-400">{d.year}</div>
-            <div className="font-medium text-black">${d.value}B</div>
+            <div className="font-medium text-black">₹{(d.value * 0.084).toFixed(1)}L Cr</div>
           </div>
         ))}
       </div>
